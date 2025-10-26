@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌟 Aura: AI Public Speaking Coach
 
-# Run and deploy your AI Studio app
+**HackPSU 2025 Submission – by The HackStreet Boys**
 
-This contains everything you need to run your app locally.
+Aura is an **AI-powered public speaking coach** that helps users build confidence, improve delivery, and master stage presence.  
+It gives **real-time feedback** on posture, gestures, voice clarity, and eye contact — using your **camera, microphone, and AI models** — all in your browser.
 
-View your app in AI Studio: https://ai.studio/apps/drive/18bYCHVmoqoOx-DeS_0v9c5ZmsVLqDEUI
+---
 
-## Run Locally
+## 🚀 Features
 
-**Prerequisites:**  Node.js
+### 🎤 Voice & Speech Analysis
+- Detects **filler words**, **pace**, and **clarity**
+- Gives **voice confidence scores** and speaking advice
+- Calculates **topic adherence** with keyword-based evaluation
 
+### 🧍‍♀️ Body Language Detection
+- Uses **MediaPipe Pose & FaceMesh** to track:
+  - Posture (slouching, leaning)
+  - Eye contact (facing vs looking away)
+  - Hand gestures and fidgeting
+  - Smile / facial warmth
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 🧠 AI-Powered Coaching
+- Uses **Gemini API** (`VITE_GEMINI_API_KEY`) for summary analysis
+- Generates a **comprehensive feedback report**:
+  - Confidence / Presence score  
+  - Strengths and areas for improvement  
+  - Timestamped highlights (“slouched at 0:25”, “great gesture at 1:12”)
+
+### 📊 Visual Reports
+- Session summary dashboard with:
+  - Confidence graph over time
+  - Topic adherence
+  - Voice metrics (pace, filler words, clarity)
+- Exportable session data and detailed highlights
+
+---
+
+## 🏗️ Tech Stack
+
+| Layer | Tools |
+|-------|-------|
+| Frontend | React + TypeScript + Vite + Tailwind CSS |
+| Vision AI | MediaPipe (Pose & FaceMesh) |
+| Audio Analysis | Web Speech API + Gemini summarization |
+| Backend (optional) | FastAPI (Python) for server-side video analysis |
+| Hosting | Vercel / Custom .tech domain |
+| APIs | Gemini API (`VITE_GEMINI_API_KEY`) |
+
+---
+
+## ⚙️ Installation (Local Setup)
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/Rjmomota/Aura-HACKPSU2025.git
+cd Aura-HACKPSU2025
